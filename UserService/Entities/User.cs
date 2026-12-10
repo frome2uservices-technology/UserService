@@ -5,6 +5,8 @@
         public Guid Id { get; set; }
         public string MemberId { get; set; } = string.Empty;
         public string PasswordHash { get; set; } = string.Empty;
-        public string[] Roles { get; set; } = Array.Empty<string>();
+        public string Role { get; set; } = string.Empty;
+        public string? RefreshToken { get; set; }
+        public DateTime? RefreshTokenExpiryTime { get; set; }
     }
 }

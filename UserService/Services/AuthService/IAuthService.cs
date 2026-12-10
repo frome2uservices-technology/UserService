@@ -5,7 +5,9 @@ namespace UserService.Services.AuthService
 {
     public interface IAuthService
     {
-        Task<string?> RegisterAsync(RegisterUserDto request);
-        Task<string?> LoginAsync(LoginUserDto request);
+        Task<TokenResponseDto?> GetAnonymousToken();
+        Task<string?> RegisterUserAsync(RegisterUserDto request);
+        Task<TokenResponseDto?> GetUserTokenAsync(LoginUserDto request);
+        Task<TokenResponseDto?> RefreshTokenAsync(RefreshTokenRequestDto request);
     }
 }
